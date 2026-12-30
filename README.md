@@ -7,6 +7,7 @@ This repository contains the projects developed during my CodeAlpha internship. 
 | Task | Project | Technologies | Description |
 |------|---------|--------------|-------------|
 | — | [Language Translation Tool](./Language-Translation-Tool/) | HTML, CSS, JavaScript, Translation APIs | Translate text between 80 languages with auto-detect, copy and text-to-speech |
+| — | [Chatbot for FAQs](./Chatbot-for-FAQs/) | Python, NLTK, TF-IDF, Cosine Similarity, HTML/CSS/JavaScript | FAQ chatbot that preprocesses questions and returns the best matching answer, with CLI and web chat UI |
 
 ## Repository Structure
 
