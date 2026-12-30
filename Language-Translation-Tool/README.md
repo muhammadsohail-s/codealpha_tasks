@@ -34,23 +34,36 @@ Language-Translation-Tool/
 └── README.md    # Project documentation
 ```
 
-## How to Run
+## How to Check on Your PC (Step by Step)
 
-No installation is required.
+No installation is required. You only need a web browser and internet.
 
-1. Open `index.html` directly in any modern browser, or
-2. Serve the folder with a local static server:
+1. Download this repository: green **Code** button on GitHub → **Download ZIP**, then right-click the ZIP → **Extract All**.
+2. Open the `Language-Translation-Tool` folder.
+3. Double-click `index.html`. It opens in your browser.
+4. Type any English text in the left box, for example: `Hello, how are you?`
+5. Keep **From: English** and **To: Urdu** (the default), then click **Translate**.
+6. The Urdu translation appears in the right box.
+7. Try the extra buttons: **copy** the translation, **listen** to it with the speaker button, **swap** the languages, or **download** the result.
+
+Optional — serve it with a local static server instead:
 
 ```bash
 npx serve .
 ```
 
-## Usage
+## How to Use
 
-1. Type or paste text into the input box.
+1. Type or paste text into the input box (up to 5,000 characters).
 2. Select the source language (or keep **Auto-detect**) and the target language.
 3. Click **Translate** (or press `Ctrl + Enter`).
-4. Copy the result, listen to it, or download it using the buttons provided.
+4. Read the translated text, then copy it, listen to it, or download it using the buttons provided.
+5. Use the swap button to translate back in the opposite direction.
+
+## Troubleshooting
+
+- **Translation does not appear:** check your internet connection; the free translation service has daily limits, so wait a moment and try again.
+- **No sound on listen:** allow sound in your browser and check that your device volume is on. Some languages may not have a voice installed on your device.
 
 ## Author
 

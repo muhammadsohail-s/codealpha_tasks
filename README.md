@@ -14,9 +14,15 @@ This repository contains the projects developed during my CodeAlpha internship. 
 
 Each task folder is a complete, independent project. Open a project folder and follow its README to run it.
 
-## How to Run
+## How to Check the Projects on Your PC
 
-Open the corresponding project folder and follow the instructions in its README.
+1. Click the green **Code** button above → **Download ZIP**.
+2. Right-click the downloaded ZIP → **Extract All**.
+3. **Language Translation Tool:** open its folder and double-click `index.html` — no installation needed.
+4. **Chatbot for FAQs:** open its folder and double-click `index.html` — no installation needed. A Python version is also included.
+5. **Object Detection and Tracking:** install Python (tick **"Add python.exe to PATH"**), then in PowerShell/Terminal run `pip install -r requirements.txt` inside its folder, test with `python main.py --demo`, then run `python main.py` for your webcam.
+
+Each project folder has its own README with full step-by-step instructions, usage examples and troubleshooting.
 
 ## Author
 

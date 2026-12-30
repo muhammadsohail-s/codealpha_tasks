@@ -44,27 +44,51 @@ pip install -r requirements.txt
 
 NLTK is optional. Without it, the chatbot automatically uses its built-in tokenizer and stemmer.
 
-## How to Run
+## How to Check on Your PC (Step by Step)
 
-Interactive chat:
+### Option A — Web chat UI (easiest, no installation)
+
+1. Download this repository: green **Code** button on GitHub → **Download ZIP**, then right-click the ZIP → **Extract All**.
+2. Open the `Chatbot-for-FAQs` folder.
+3. Double-click `index.html`. It opens in your browser.
+4. Click a suggested question, or type your own question, for example: `How much will it cost me?`
+5. Press **Enter** or click **Send**. The bot replies with the best matching answer and shows the matched FAQ with a confidence percentage.
+
+### Option B — Python chatbot
+
+1. Install Python from [python.org](https://www.python.org/downloads/). During installation, tick **"Add python.exe to PATH"**.
+2. Open PowerShell (Windows) or Terminal (Mac/Linux) and go into this folder:
 
 ```bash
+cd Chatbot-for-FAQs
+pip install -r requirements.txt
 python chatbot.py
 ```
 
-Ask a single question:
+3. Type your question and press Enter. Type `quit` to exit.
+
+Ask a single question without interactive chat:
 
 ```bash
 python chatbot.py --ask "How much do your services cost?"
 ```
-
-Web chat UI: open `index.html` in any modern browser (no server needed).
 
 Run the tests:
 
 ```bash
 python -m unittest -v
 ```
+
+## How to Use
+
+- Ask questions in your own words — the chatbot matches meaning, not exact wording. For example, *"What is your price?"*, *"How much will it cost?"* and *"What are your charges?"* all match the pricing FAQ.
+- If the bot cannot find a confident match, it says so and gives contact details instead of guessing.
+- To use your own FAQs, edit `faqs.json` (add question/answer pairs) and run the chatbot again — no code changes needed.
+
+## Troubleshooting
+
+- **`python is not recognized`:** Python was installed without the PATH option. Reinstall Python and tick **"Add python.exe to PATH"**.
+- **NLTK not installed:** the chatbot still works with its built-in tokenizer; run `pip install -r requirements.txt` to enable full NLTK preprocessing.
 
 ## How It Works
 
