@@ -1,0 +1,6 @@
+# Real-time video input, drawing and demo mode
+opencv-python>=4.8
+# Pre-trained YOLO object detection model (downloads weights on first use)
+ultralytics>=8.0
+# SORT tracking (Kalman filter + IoU association)
+numpy>=1.24

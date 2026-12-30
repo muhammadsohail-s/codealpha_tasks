@@ -33,3 +33,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Model weights and generated videos
+*.pt
+*.onnx
+output.mp4
+demo_output.mp4
